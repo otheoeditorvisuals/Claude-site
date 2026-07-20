@@ -1,52 +1,52 @@
-# OTHEO — Portfolio
+# OTHEO — Portfólio
 
-Premium portfolio for a video editor, videomaker and motion designer.
-React · TypeScript · TailwindCSS v4 · Framer Motion · Lenis smooth scroll.
+Portfólio premium de um video editor, videomaker e motion designer.
+React · TypeScript · TailwindCSS v4 · Framer Motion · rolagem suave com Lenis.
 
-## Run it
+## Como rodar
 
 ```bash
 npm install
-npm run dev      # local development
-npm run build    # production build (dist/)
+npm run dev      # desenvolvimento local
+npm run build    # build de produção (dist/)
 ```
 
-## Add a project (the only step you ever need)
+## Adicionar um projeto (o único passo necessário)
 
-Open `src/data/projects.ts` and add an entry:
+Abra `src/data/projects.ts` e adicione uma entrada:
 
 ```ts
 {
-  title: 'Brand Film — Summer Drop',
+  title: 'Filme de Marca — Lançamento de Verão',
   category: 'short-form', // short-form | long-form | vsl | motion-design | videomaking | storymaker
-  thumbnail: '/thumbnails/summer-drop.jpg', // file placed in /public/thumbnails
-  video: 'https://www.youtube.com/watch?v=XXXXXXXX', // YouTube, Vimeo or /video.mp4
-  client: 'Client Name',
-  description: 'Fast-paced vertical edit with kinetic type.',
+  thumbnail: '/thumbnails/lancamento-verao.jpg', // arquivo colocado em /public/thumbnails
+  video: 'https://www.youtube.com/watch?v=XXXXXXXX', // YouTube, Vimeo ou /video.mp4
+  client: 'Nome do Cliente',
+  description: 'Edição vertical acelerada com tipografia cinética.',
 }
 ```
 
-It appears in the right category automatically. Categories with no
-projects show intentional "Coming Soon" slots.
+O projeto aparece automaticamente na categoria certa. Categorias sem
+projetos exibem slots intencionais de "Em Breve".
 
-## Personalize
+## Personalizar
 
-Everything editable lives in `src/data/site.ts`:
+Tudo que é editável fica em `src/data/site.ts`:
 
-- `reelVideo` — drop your demo reel at `public/reel.mp4` and set `'/reel.mp4'`
-  to make the hero play it (muted, looped).
-- `portrait` — drop a photo at `public/portrait.jpg` and set `'/portrait.jpg'`;
-  it renders black & white automatically.
-- `email`, `instagram`, stats, services copy, testimonials.
+- `reelVideo` — coloque seu demo reel em `public/reel.mp4` e defina `'/reel.mp4'`
+  para o hero reproduzi-lo (mudo, em loop).
+- `portrait` — coloque uma foto em `public/portrait.jpg` e defina `'/portrait.jpg'`;
+  ela é renderizada em preto e branco automaticamente.
+- `email`, `instagram`, estatísticas, textos dos serviços, depoimentos.
 
-## Structure
+## Estrutura
 
 ```
 src/
-  data/        projects.ts (work) · site.ts (copy, links, media)
-  lib/         scroll.ts (Lenis smooth scrolling)
+  data/        projects.ts (trabalhos) · site.ts (textos, links, mídia)
+  lib/         scroll.ts (rolagem suave com Lenis)
   components/
-    ui/        cursor, magnetic buttons, reveal/text/parallax primitives
+    ui/        cursor, botões magnéticos, primitivos de reveal/texto/parallax
     layout/    Navbar, Footer
     sections/  Hero, About, Projects, Services, Testimonials, FinalCTA
 ```

@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect } from 'react'
 import type { Project } from '../../data/projects'
 
-/** Convert YouTube / Vimeo page URLs into embeddable players. */
+/** Converte URLs de página do YouTube / Vimeo em players incorporáveis. */
 function toEmbedUrl(url: string): string | null {
   const yt = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/)([\w-]{6,})/)
   if (yt) return `https://www.youtube.com/embed/${yt[1]}?autoplay=1&rel=0`
@@ -16,7 +16,7 @@ interface LightboxProps {
   onClose: () => void
 }
 
-/** Full-screen dimmed player for project films. */
+/** Player em tela cheia, com fundo escurecido, para os filmes dos projetos. */
 export function Lightbox({ project, onClose }: LightboxProps) {
   useEffect(() => {
     if (!project) return
@@ -69,7 +69,7 @@ export function Lightbox({ project, onClose }: LightboxProps) {
           <button
             type="button"
             onClick={onClose}
-            aria-label="Close video"
+            aria-label="Fechar vídeo"
             className="glass absolute right-6 top-6 flex size-11 items-center justify-center rounded-full text-mist transition-colors hover:text-ink"
           >
             <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">

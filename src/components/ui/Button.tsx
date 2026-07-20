@@ -15,7 +15,7 @@ const styles = {
     'glass text-ink hover:border-accent/50 hover:bg-white/[0.07] transition-all duration-300',
 } as const
 
-/** Magnetic pill button — the only two button styles on the site. */
+/** Botão pílula magnético — os únicos dois estilos de botão do site. */
 export function Button({ children, href, onClick, variant = 'solid' }: ButtonProps) {
   const className = `inline-flex items-center justify-center rounded-full px-8 py-4 text-sm font-medium tracking-wide ${styles[variant]}`
 

@@ -1,19 +1,19 @@
 /**
  * ————————————————————————————————————————————————————————————————
- * PROJECT SYSTEM — the only file you edit to publish work.
+ * SISTEMA DE PROJETOS — o único arquivo que você edita para publicar trabalhos.
  *
- * Add an entry to `projects` and it automatically appears in the
- * right category section. No layout editing, ever.
+ * Adicione uma entrada em `projects` e ela aparece automaticamente
+ * na categoria certa. Sem editar layout, nunca.
  *
- * Example:
+ * Exemplo:
  *
  *   {
- *     title: 'Brand Film — Summer Drop',
+ *     title: 'Filme de Marca — Lançamento de Verão',
  *     category: 'short-form',
- *     thumbnail: '/thumbnails/summer-drop.jpg',
+ *     thumbnail: '/thumbnails/lancamento-verao.jpg',
  *     video: 'https://www.youtube.com/watch?v=XXXXXXXX',
- *     client: 'Client Name',
- *     description: 'Fast-paced vertical edit with kinetic type.',
+ *     client: 'Nome do Cliente',
+ *     description: 'Edição vertical acelerada com tipografia cinética.',
  *   }
  * ————————————————————————————————————————————————————————————————
  */
@@ -29,9 +29,9 @@ export type CategoryId =
 export interface Project {
   title: string
   category: CategoryId
-  /** Path under /public or a full URL. Optional — slots look premium without one. */
+  /** Caminho dentro de /public ou URL completa. Opcional — os slots ficam premium sem ela. */
   thumbnail?: string
-  /** YouTube / Vimeo URL or a direct .mp4 path. */
+  /** URL do YouTube / Vimeo ou caminho direto para um .mp4. */
   video?: string
   client?: string
   description?: string
@@ -44,16 +44,16 @@ export interface Category {
 }
 
 export const categories: Category[] = [
-  { id: 'short-form', label: 'Short Form', tagline: 'Edits engineered for attention.' },
-  { id: 'long-form', label: 'Long Form', tagline: 'Narratives with room to breathe.' },
-  { id: 'vsl', label: 'VSL', tagline: 'Sales letters that hold the frame.' },
-  { id: 'motion-design', label: 'Motion Design', tagline: 'Type, texture and movement.' },
-  { id: 'videomaking', label: 'Videomaking', tagline: 'Directed, shot and finished.' },
-  { id: 'storymaker', label: 'Storymaker', tagline: 'Stories built frame by frame.' },
+  { id: 'short-form', label: 'Short Form', tagline: 'Edições feitas para prender a atenção.' },
+  { id: 'long-form', label: 'Long Form', tagline: 'Narrativas com espaço para respirar.' },
+  { id: 'vsl', label: 'VSL', tagline: 'Cartas de venda que seguram o espectador.' },
+  { id: 'motion-design', label: 'Motion Design', tagline: 'Tipografia, textura e movimento.' },
+  { id: 'videomaking', label: 'Videomaking', tagline: 'Dirigido, filmado e finalizado.' },
+  { id: 'storymaker', label: 'Storymaker', tagline: 'Histórias construídas frame a frame.' },
 ]
 
 export const projects: Project[] = [
-  // Add your projects here. Empty categories render premium "Coming Soon" slots.
+  // Adicione seus projetos aqui. Categorias vazias exibem slots premium de "Em Breve".
 ]
 
 export const projectsByCategory = (id: CategoryId): Project[] =>

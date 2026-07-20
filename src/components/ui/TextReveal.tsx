@@ -9,16 +9,17 @@ const word: Variants = {
 
 interface TextRevealProps {
   text: string
-  /** Seconds before the first word animates. */
+  /** Segundos antes de a primeira palavra animar. */
   delay?: number
   className?: string
   as?: 'h1' | 'h2' | 'h3' | 'p' | 'span'
 }
 
 /**
- * Word-by-word rise reveal for headlines. The in-view observer lives on the
- * (always visible) parent — the clipped words only receive variants, so the
- * animation reliably fires even though each word starts fully masked.
+ * Reveal de headline palavra por palavra. O observador de visibilidade fica
+ * no pai (sempre visível) — as palavras mascaradas só recebem variants, então
+ * a animação dispara de forma confiável mesmo com cada palavra começando
+ * totalmente oculta pelo clip.
  */
 export function TextReveal({ text, delay = 0, className, as = 'span' }: TextRevealProps) {
   const MotionTag = motion[as]

@@ -5,14 +5,14 @@ const EASE = [0.16, 1, 0.3, 1] as const
 
 interface RevealProps {
   children: ReactNode
-  /** Seconds to wait before animating in. */
+  /** Segundos de espera antes de animar a entrada. */
   delay?: number
-  /** Extra distance travelled upward, in px. */
+  /** Distância extra percorrida para cima, em px. */
   y?: number
   className?: string
 }
 
-/** Soft blur-up reveal used across every section — the house animation. */
+/** Reveal suave com blur usado em todas as seções — a animação da casa. */
 export function Reveal({ children, delay = 0, y = 32, className }: RevealProps) {
   const variants: Variants = {
     hidden: { opacity: 0, y, filter: 'blur(10px)' },

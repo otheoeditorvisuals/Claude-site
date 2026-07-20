@@ -5,19 +5,19 @@ import { SectionHeading } from '../ui/SectionHeading'
 import { Lightbox } from './Lightbox'
 import { ProjectCard } from './ProjectCard'
 
-/** How many "Coming Soon" slots an empty category shows. */
+/** Quantos slots de "Em Breve" uma categoria vazia exibe. */
 const EMPTY_SLOTS = 2
 
 /**
- * Selected Work. Categories and cards flow entirely from src/data/projects.ts —
- * adding a project there places it here automatically.
+ * Trabalhos Selecionados. Categorias e cards fluem inteiramente de
+ * src/data/projects.ts — adicionar um projeto lá o posiciona aqui automaticamente.
  */
 export function Projects() {
   const [playing, setPlaying] = useState<Project | null>(null)
 
   return (
     <section id="work" className="mx-auto max-w-6xl px-6 py-32 sm:py-44">
-      <SectionHeading eyebrow="Selected Work" title="Every frame, on purpose." />
+      <SectionHeading eyebrow="Trabalhos Selecionados" title="Cada frame, com propósito." />
 
       <div className="mt-24 space-y-28 sm:mt-32">
         {categories.map((category, index) => {

@@ -3,12 +3,12 @@ import { useRef, type ReactNode } from 'react'
 
 interface ParallaxProps {
   children: ReactNode
-  /** Total vertical drift in px across the element's scroll range. */
+  /** Deslocamento vertical total em px ao longo do trajeto de rolagem do elemento. */
   distance?: number
   className?: string
 }
 
-/** Gentle parallax drift as the element crosses the viewport. */
+/** Deriva suave de parallax enquanto o elemento cruza a viewport. */
 export function Parallax({ children, distance = 60, className }: ParallaxProps) {
   const ref = useRef<HTMLDivElement>(null)
   const reduced = useReducedMotion()

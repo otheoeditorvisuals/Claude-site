@@ -2,7 +2,7 @@ import Lenis from 'lenis'
 
 let lenis: Lenis | null = null
 
-/** Start buttery smooth scrolling. No-op when the user prefers reduced motion. */
+/** Inicia a rolagem suave. Não faz nada quando o usuário prefere movimento reduzido. */
 export function initSmoothScroll(): () => void {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     return () => {}
@@ -24,7 +24,7 @@ export function initSmoothScroll(): () => void {
   }
 }
 
-/** Scroll to an element id ("#work") through Lenis when active, natively otherwise. */
+/** Rola até um id de elemento ("#work") via Lenis quando ativo; nativamente caso contrário. */
 export function scrollToSection(hash: string) {
   const el = document.querySelector(hash)
   if (!el) return

@@ -7,9 +7,9 @@ import { Button } from '../ui/Button'
 const EASE = [0.16, 1, 0.3, 1] as const
 
 /**
- * Full-screen cinematic opening. Plays the demo reel (muted, looped) when
- * `site.reelVideo` is set; otherwise a slow-breathing light field stands in —
- * deliberate, not placeholder.
+ * Abertura cinematográfica em tela cheia. Reproduz o demo reel (mudo, em loop)
+ * quando `site.reelVideo` está definido; caso contrário, um campo de luz que
+ * respira lentamente ocupa o lugar — proposital, não provisório.
  */
 export function Hero() {
   const ref = useRef<HTMLElement>(null)
@@ -20,7 +20,7 @@ export function Hero() {
 
   return (
     <section ref={ref} id="top" className="grain relative flex min-h-svh items-center justify-center overflow-hidden">
-      {/* Backdrop: demo reel, or the cinematic stand-in */}
+      {/* Fundo: demo reel, ou o substituto cinematográfico */}
       <div className="absolute inset-0">
         {site.reelVideo ? (
           <video
@@ -45,7 +45,7 @@ export function Hero() {
             transition={{ duration: 14, repeat: Infinity, ease: 'easeInOut' }}
           />
         )}
-        {/* Dark overlay + vignette keeps type legible over any footage */}
+        {/* Overlay escuro + vinheta mantém a tipografia legível sobre qualquer footage */}
         <div className="absolute inset-0 bg-base/60" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_40%,#090909_100%)]" />
       </div>
@@ -60,7 +60,7 @@ export function Hero() {
           animate={{ opacity: 1 }}
           transition={{ duration: 1.2, delay: 0.2 }}
         >
-          Premium Post-Production
+          Pós-Produção Premium
         </motion.p>
 
         <h1 className="text-[clamp(2.75rem,9vw,6.5rem)] font-semibold leading-[1.02] tracking-display text-ink">
@@ -94,15 +94,15 @@ export function Hero() {
           transition={{ duration: 1, ease: EASE, delay: 1.1 }}
         >
           <Button href="#work" onClick={() => scrollToSection('#work')}>
-            View Projects
+            Ver Projetos
           </Button>
           <Button variant="ghost" href="#contact" onClick={() => scrollToSection('#contact')}>
-            Let's Work Together
+            Vamos Trabalhar Juntos
           </Button>
         </motion.div>
       </motion.div>
 
-      {/* Scroll indicator */}
+      {/* Indicador de rolagem */}
       <motion.div
         aria-hidden="true"
         className="absolute bottom-10 left-1/2 z-10 -translate-x-1/2"

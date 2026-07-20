@@ -1,12 +1,12 @@
 import { site } from '../../data/site'
 
-/** Wordmark, two links, copyright. Nothing else. */
+/** Marca, dois links, copyright. Nada além disso. */
 export function Footer() {
   return (
     <footer className="border-t border-line">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-6 py-12 sm:flex-row">
         <p className="text-sm font-semibold tracking-[0.22em] text-ink">{site.wordmark}</p>
-        <nav aria-label="Social" className="flex items-center gap-8">
+        <nav aria-label="Redes sociais" className="flex items-center gap-8">
           <a
             href={site.instagram}
             target="_blank"
@@ -19,11 +19,11 @@ export function Footer() {
             href={`mailto:${site.email}`}
             className="text-sm text-mist transition-colors duration-300 hover:text-ink"
           >
-            Email
+            E-mail
           </a>
         </nav>
         <p className="text-xs text-faint">
-          © {new Date().getFullYear()} {site.name}. All rights reserved.
+          © {new Date().getFullYear()} {site.name}. Todos os direitos reservados.
         </p>
       </div>
     </footer>

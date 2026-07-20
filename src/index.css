@@ -2,7 +2,7 @@
 @import 'tailwindcss';
 
 @theme {
-  /* ————— Visual identity ————— */
+  /* ————— Identidade visual ————— */
   --color-base: #090909;
   --color-elevated: #0e0e0f;
   --color-ink: #f5f5f4;
@@ -67,7 +67,7 @@ body {
   border-radius: 4px;
 }
 
-/* Hide the native cursor only while the custom cursor is mounted (fine pointers) */
+/* Oculta o cursor nativo apenas enquanto o cursor customizado está montado (ponteiros finos) */
 html.has-custom-cursor,
 html.has-custom-cursor a,
 html.has-custom-cursor button,
@@ -75,7 +75,7 @@ html.has-custom-cursor [role='button'] {
   cursor: none;
 }
 
-/* ————— Reusable surface treatments ————— */
+/* ————— Tratamentos de superfície reutilizáveis ————— */
 @utility glass {
   background: rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(24px) saturate(140%);
@@ -91,7 +91,7 @@ html.has-custom-cursor [role='button'] {
   font-weight: 500;
 }
 
-/* Cinematic film grain, generated — no network asset */
+/* Granulação cinematográfica de filme, gerada — sem asset de rede */
 @utility grain {
   position: relative;
 }

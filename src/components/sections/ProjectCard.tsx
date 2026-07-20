@@ -15,9 +15,9 @@ interface ProjectCardProps {
 }
 
 /**
- * One video slot. With a project it shows the thumbnail and opens the film;
- * without one it renders the intentional "Coming Soon" state — same frame,
- * same finish, so the grid never looks unfinished.
+ * Um slot de vídeo. Com projeto, exibe a thumbnail e abre o filme;
+ * sem projeto, renderiza o estado intencional de "Em Breve" — mesma moldura,
+ * mesmo acabamento, para o grid nunca parecer inacabado.
  */
 export function ProjectCard({ project, onPlay }: ProjectCardProps) {
   const interactive = Boolean(project?.video)
@@ -37,17 +37,17 @@ export function ProjectCard({ project, onPlay }: ProjectCardProps) {
         />
       )}
 
-      {/* Soft glass sheen */}
+      {/* Brilho suave de vidro */}
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.05),transparent_60%)]" />
 
-      {/* Centered play control */}
+      {/* Controle de play centralizado */}
       <div className="absolute inset-0 flex items-center justify-center">
         <div className="glass flex size-16 items-center justify-center rounded-full text-ink/80 transition-all duration-500 group-hover:scale-110 group-hover:border-accent/40 group-hover:text-ink sm:size-[4.5rem]">
           <PlayGlyph />
         </div>
       </div>
 
-      {/* Caption bar */}
+      {/* Barra de legenda */}
       <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-5">
         {project ? (
           <div className="min-w-0">
@@ -56,7 +56,7 @@ export function ProjectCard({ project, onPlay }: ProjectCardProps) {
           </div>
         ) : (
           <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-faint transition-colors duration-500 group-hover:text-mist">
-            Coming Soon
+            Em Breve
           </p>
         )}
       </div>
@@ -69,7 +69,7 @@ export function ProjectCard({ project, onPlay }: ProjectCardProps) {
         type="button"
         onClick={() => onPlay?.(project)}
         className="block w-full text-left"
-        aria-label={`Play ${project.title}`}
+        aria-label={`Reproduzir ${project.title}`}
       >
         {inner}
       </button>

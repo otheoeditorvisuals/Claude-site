@@ -3,19 +3,19 @@ import { Parallax } from '../ui/Parallax'
 import { Reveal } from '../ui/Reveal'
 import { TextReveal } from '../ui/TextReveal'
 
-/** Portrait + statement + the two numbers that matter. Nothing else. */
+/** Retrato + declaração + os dois números que importam. Nada além disso. */
 export function About() {
   return (
     <section id="about" className="mx-auto max-w-6xl px-6 py-32 sm:py-44">
       <div className="grid items-center gap-16 lg:grid-cols-[5fr_6fr] lg:gap-24">
-        {/* Portrait — rendered black & white; elegant monogram slot until provided */}
+        {/* Retrato — renderizado em preto e branco; slot elegante com monograma até a foto chegar */}
         <Parallax distance={40}>
           <Reveal>
             <div className="glass relative aspect-[3/4] overflow-hidden rounded-3xl">
               {site.portrait ? (
                 <img
                   src={site.portrait}
-                  alt={`Portrait of ${site.name}`}
+                  alt={`Retrato de ${site.name}`}
                   loading="lazy"
                   className="size-full object-cover grayscale"
                 />
@@ -32,7 +32,7 @@ export function About() {
 
         <div>
           <Reveal>
-            <p className="eyebrow mb-6">About</p>
+            <p className="eyebrow mb-6">Sobre</p>
           </Reveal>
           <TextReveal
             as="h2"

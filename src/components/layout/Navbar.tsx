@@ -4,13 +4,13 @@ import { site } from '../../data/site'
 import { scrollToSection } from '../../lib/scroll'
 
 const links = [
-  { label: 'Work', hash: '#work' },
-  { label: 'About', hash: '#about' },
-  { label: 'Services', hash: '#services' },
-  { label: 'Contact', hash: '#contact' },
+  { label: 'Trabalhos', hash: '#work' },
+  { label: 'Sobre', hash: '#about' },
+  { label: 'Serviços', hash: '#services' },
+  { label: 'Contato', hash: '#contact' },
 ]
 
-/** Floating glass navbar — retreats on scroll down, returns on scroll up. */
+/** Navbar flutuante de vidro — recua ao rolar para baixo, retorna ao rolar para cima. */
 export function Navbar() {
   const { scrollY } = useScroll()
   const [hidden, setHidden] = useState(false)
@@ -36,7 +36,7 @@ export function Navbar() {
           className="fixed inset-x-0 top-5 z-50 flex justify-center px-5"
         >
           <nav
-            aria-label="Main"
+            aria-label="Navegação principal"
             className="glass flex w-full max-w-2xl items-center justify-between rounded-full py-2.5 pl-6 pr-2.5"
           >
             <a
@@ -62,14 +62,14 @@ export function Navbar() {
               href={`mailto:${site.email}`}
               className="rounded-full bg-ink px-5 py-2.5 text-[13px] font-medium text-base transition-colors duration-300 hover:bg-white sm:hidden"
             >
-              Contact
+              Contato
             </a>
             <a
               href="#contact"
               onClick={go('#contact')}
               className="hidden rounded-full bg-ink px-5 py-2.5 text-[13px] font-medium text-base transition-colors duration-300 hover:bg-white sm:block"
             >
-              Let's Talk
+              Vamos Conversar
             </a>
           </nav>
         </motion.header>

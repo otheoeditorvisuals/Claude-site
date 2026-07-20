@@ -3,12 +3,12 @@ import { useRef, type ReactNode } from 'react'
 
 interface MagneticProps {
   children: ReactNode
-  /** How far the element leans toward the cursor (0–1 of the offset). */
+  /** O quanto o elemento se inclina em direção ao cursor (0–1 do deslocamento). */
   strength?: number
   className?: string
 }
 
-/** Wraps any element so it subtly gravitates toward the cursor. */
+/** Envolve qualquer elemento para que ele gravite sutilmente em direção ao cursor. */
 export function Magnetic({ children, strength = 0.25, className }: MagneticProps) {
   const ref = useRef<HTMLDivElement>(null)
   const reduced = useReducedMotion()

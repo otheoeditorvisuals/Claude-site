@@ -2,9 +2,10 @@ import { motion, useMotionValue, useSpring } from 'framer-motion'
 import { useEffect, useState } from 'react'
 
 /**
- * Minimal two-part cursor: a crisp dot that tracks 1:1 and a lagging ring
- * that swells over interactive elements. Mounts only on fine pointers with
- * motion enabled — touch and reduced-motion users keep the native cursor.
+ * Cursor minimalista em duas partes: um ponto preciso que acompanha 1:1 e um
+ * anel com atraso que se expande sobre elementos interativos. Monta apenas em
+ * ponteiros finos com movimento habilitado — usuários de touch ou com movimento
+ * reduzido mantêm o cursor nativo.
  */
 export function CustomCursor() {
   const [enabled, setEnabled] = useState(false)

@@ -3,11 +3,11 @@ import { services } from '../../data/site'
 import { Reveal } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
 
-/** Five disciplines, one quiet grid. */
+/** Cinco ofícios, um grid silencioso. */
 export function Services() {
   return (
     <section id="services" className="mx-auto max-w-6xl px-6 py-32 sm:py-44">
-      <SectionHeading eyebrow="Services" title="One vision, five crafts." />
+      <SectionHeading eyebrow="Serviços" title="Uma visão, cinco ofícios." />
 
       <div className="mt-20 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((service, i) => (

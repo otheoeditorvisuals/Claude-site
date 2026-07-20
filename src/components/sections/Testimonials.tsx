@@ -3,14 +3,14 @@ import { Reveal } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
 
 /**
- * Pure typography — no screenshot cards. Reads from src/data/site.ts;
- * until real client words arrive, the section holds the space with the
- * same intentional quiet as the project slots.
+ * Tipografia pura — sem cards de screenshot. Lê de src/data/site.ts;
+ * até as palavras reais dos clientes chegarem, a seção sustenta o espaço
+ * com a mesma quietude intencional dos slots de projeto.
  */
 export function Testimonials() {
   return (
     <section id="testimonials" className="mx-auto max-w-5xl px-6 py-32 sm:py-44">
-      <SectionHeading eyebrow="Testimonials" title="In their words." align="center" />
+      <SectionHeading eyebrow="Depoimentos" title="Na voz de quem confia." align="center" />
 
       <div className="mt-20">
         {testimonials.length > 0 ? (
@@ -33,10 +33,10 @@ export function Testimonials() {
           <Reveal>
             <div className="mx-auto max-w-2xl border-y border-line py-16 text-center">
               <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-faint">
-                Coming Soon
+                Em Breve
               </p>
               <p className="mt-5 text-lg text-mist">
-                The work speaks first. Client words arrive here next.
+                O trabalho fala primeiro. As palavras dos clientes chegam aqui em seguida.
               </p>
             </div>
           </Reveal>

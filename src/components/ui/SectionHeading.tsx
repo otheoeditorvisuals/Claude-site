@@ -7,7 +7,7 @@ interface SectionHeadingProps {
   align?: 'left' | 'center'
 }
 
-/** Eyebrow label + display headline, the rhythm every section opens with. */
+/** Rótulo eyebrow + headline de display, o ritmo com que toda seção abre. */
 export function SectionHeading({ eyebrow, title, align = 'left' }: SectionHeadingProps) {
   return (
     <div className={align === 'center' ? 'text-center' : ''}>

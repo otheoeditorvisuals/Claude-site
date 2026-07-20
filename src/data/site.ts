@@ -1,24 +1,24 @@
 /**
- * Site-wide content. Edit copy, links and media here — never inside components.
+ * Conteúdo global do site. Edite textos, links e mídia aqui — nunca dentro dos componentes.
  */
 
 export const site = {
   name: 'Otheo',
   wordmark: 'OTHEO',
   roles: ['Video Editor', 'Videomaker', 'Motion Designer'],
-  heroSubtitle: 'Cinematic stories for brands and creators who refuse to blend in.',
-  /** Drop a demo-reel file in /public (e.g. /reel.mp4) and reference it here. */
+  heroSubtitle: 'Histórias cinematográficas para marcas e criadores que se recusam a passar despercebidos.',
+  /** Coloque seu demo reel em /public (ex.: /reel.mp4) e referencie aqui. */
   reelVideo: '',
-  /** Portrait for the About section (rendered black & white). e.g. '/portrait.jpg' */
+  /** Retrato da seção Sobre (renderizado em preto e branco). Ex.: '/portrait.jpg' */
   portrait: '',
   email: 'otheoeditor@gmail.com',
   instagram: 'https://instagram.com/otheoeditor',
   stats: [
-    { value: '50+', label: 'Clients' },
-    { value: '1M+', label: 'Views Generated' },
+    { value: '50+', label: 'Clientes' },
+    { value: '1M+', label: 'Visualizações Geradas' },
   ],
   aboutStatement:
-    'I edit like a director thinks — every cut earns its place, every frame moves the story forward.',
+    'Edito como um diretor pensa — cada corte conquista seu lugar, cada frame move a história adiante.',
 } as const
 
 export interface Service {
@@ -27,11 +27,11 @@ export interface Service {
 }
 
 export const services: Service[] = [
-  { title: 'Video Editing', description: 'Rhythm, pacing and cuts that keep every second alive.' },
-  { title: 'Videomaking', description: 'From concept to camera to final delivery.' },
-  { title: 'Motion Design', description: 'Typography and graphics that move with intention.' },
-  { title: 'Storytelling', description: 'Structure that turns footage into feeling.' },
-  { title: 'Creative Direction', description: 'A single vision carried through every frame.' },
+  { title: 'Edição de Vídeo', description: 'Ritmo, cadência e cortes que mantêm cada segundo vivo.' },
+  { title: 'Videomaking', description: 'Do conceito à câmera até a entrega final.' },
+  { title: 'Motion Design', description: 'Tipografia e grafismos que se movem com intenção.' },
+  { title: 'Storytelling', description: 'Estrutura que transforma imagens em emoção.' },
+  { title: 'Direção Criativa', description: 'Uma única visão conduzida em cada frame.' },
 ]
 
 export interface Testimonial {
@@ -41,7 +41,7 @@ export interface Testimonial {
 }
 
 /**
- * Real words only — add testimonials as clients share them.
- * The section renders an elegant placeholder until then.
+ * Apenas palavras reais — adicione depoimentos conforme os clientes enviarem.
+ * A seção exibe um placeholder elegante até lá.
  */
 export const testimonials: Testimonial[] = []
